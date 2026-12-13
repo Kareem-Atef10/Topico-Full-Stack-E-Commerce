@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products - Topico</title>
+    <!--File CSS-->
+    <link rel="stylesheet" href="css/site_style.css">
+    <!--Font Awesome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+
+
+
+    <header>
+        <div class="container top-nav">
+            <a href="Home.html" class="logo"><img src="img/logo-black.png"></a>
+        <form action="" class="search" id="searchForm">
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search for products..."
+            >
+            <button type="submit">Search</button>
+        </form>
+
+        <div class="cart_header">
+            <div onclick="open_cart()" class="icon_cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="count_item">0</span>
+            </div>
+            <div class="tottal_price">
+                <p>My Cart:</p>
+                <p class="price_cart_Head">$0</p>
+            </div>
+        </div>
+
+        </div>
+
+        <nav>
+            <div class="links container">
+                <ul>
+                    <li><a href="Home.html">home</a></li>
+                    <li class="active"><a href="all_products.html">all product</a></li>
+                    <li><a href="item.html">item details</a></li>
+                    <li><a href="about.html">about us</a></li>
+                    <li><a href="contact.html">contact</a></li>
+                    <li><a href="my_orders.html">my orders</a></li>
+                </ul>
+
+                <div class="loging_signp">
+                    <a href="login.html">login <i class="fa-solid fa-right-to-bracket"></i></a>
+                    <a href="login.html">sign up <i class="fa-solid fa-user-plus"></i></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <div class="cart">
+        <div class="top_cart">
+            <h3>My cart <span class="count_item_cart">(0Item in Cart)</span></h3>
+            <span onclick="close_cart()" class="close_cart"><i class="fa-regular fa-circle-xmark"></i></span>
+        </div>
+
+        <div class="items_in_cart">
+            
+           
+
+        </div>
+
+        <div class="bottom_Cart">
+            <div class="total">
+                <p>Cart subtotal</p>
+                <p class="price_cart_total">$0</p>
+            </div>
+
+            <div class="button_Cart">
+                <a href="checkout.html" class="btn_cart">Proceed to checkout</a>
+                <button onclick="close_cart()" class="btn_cart trans_bg">Shop more</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="top_page">
+        <div class="container">
+            <h1>Exprience the Future of Technology with Our Topico.</h1>
+            <p>Find everything you need to transform your home into a smart, connected space. Our Topico store
+             offers a wide range of devices to fit your needs </p>
+        </div>
+    </div>
+
+
+    <section class="all_products">
+        <div class="container">
+            <div class="filter">
+                <h2>filter</h2>
+
+                <div class="filter_item">
+                    <h4>Category</h4>
+                    <div class="content" id="categories_filter">
+                         <p>Loading categories...</p>
+                    </div>
+                </div>
+
+                <div class="filter_item">
+                    <h4>Brand</h4>
+                    <div class="content">
+
+                        <div class="item">
+                            <span>Apple</span>
+                            <input type="checkbox">
+                        </div>
+
+
+                        <div class="item">
+                            <span>samsung</span>
+                            <input type="checkbox">
+                        </div>
+
+                        <div class="item">
+                            <span>intel</span>
+                            <input type="checkbox">
+                        </div>
+
+                        <div class="item">
+                            <span>oppo</span>
+                            <input type="checkbox">
+                        </div>
+
+                        <div class="item">
+                            <span>xiaomi</span>
+                            <input type="checkbox">
+                        </div>
+
+                        <div class="item">
+                            <span>Huawei</span>
+                            <input type="checkbox">
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <div class="filter_item">
+                    <h4>color</h4>
+                    <div class="content">
+
+                        <div class="item">
+                            <span class="color" style="background: red;"></span>
+                            <input type="checkbox">
+                        </div>
+
+                        <div class="item">
+                            <span class="color" style="background: blue;"></span>
+                            <input type="checkbox">
+                        </div>
+
+                        <div class="item">
+                            <span class="color" style="background: black;"></span>
+                            <input type="checkbox">
+                        </div>
+
+                        <div class="item">
+                            <span class="color" style="background:orangered;"></span>
+                            <input type="checkbox">
+                        </div>
+
+                        <div class="item">
+                            <span class="color" style="background: green;"></span>
+                            <input type="checkbox">
+                        </div>
+
+                        <div class="item">
+                            <span class="color" style="background: yellow;"></span>
+                            <input type="checkbox">
+                        </div>
+
+
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div id="product_div" class="products_div">
+
+            </div>
+        </div>
+
+
+    </section>
+
+
+
+    <div class="back_to_top">
+        <p>Back to top</p>
+    </div>
+
+
+    <footer>
+        <div class="container">
+            <div class="big_row">
+                <img src="img/logo-white.png">
+                <div class="hotline">
+                    <i class="fa-solid fa-headset"></i>
+
+                    <div class="text">
+                        <h5>Hotline Free 24/7</h5>
+                        <h6>(+100) 123 456 7890</h6>
+                    </div>
+                </div>
+
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+            </div>
+
+
+            <div class="row">
+                <h4>FAQs & Help</h4>
+                <div class="links">
+                    <a href="#">F.A.Q.'s</a>
+                    <a href="#">Ordering Tracking</a>
+                    <a href="#">Contracts</a>
+                    <a href="#">Events</a>
+                    <a href="#">Help Center</a>
+                </div>
+            </div>
+
+            <div class="row">
+                <h4>Shipping & Delivery</h4>
+                <div class="links">
+                    <a href="#">Delivery Information</a>
+                    <a href="#">Discount</a>
+                    <a href="#">Payment & Shipping</a>
+                    <a href="#">Estimated Delivery Time</a>
+                    <a href="#">Shipping Guide</a>
+                </div>
+            </div>
+
+            <div class="row">
+                <h4>Information</h4>
+                <div class="links">
+                    <a href="#">Popular</a>
+                    <a href="#">Our Services</a>
+                    <a href="#">Your Account</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+
+
+        </div>
+
+
+        <div class="bottom_footer">
+            <div class="container">
+                <p>Copyright &copy; <span>Topico</span> all rights reserved</p>
+
+                <div class="payment_img">
+                    <img src="img/payment-1.png">
+                    <img src="img/payment-2.png">
+                    <img src="img/payment-3.png">
+                    <img src="img/payment-4.png">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="js/site_main.js"></script>
+    <script src="js/all_products.js"></script>
+</body>
+</html>

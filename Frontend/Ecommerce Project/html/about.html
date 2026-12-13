@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Topico</title>
+
+    <!--File CSS-->
+    <link rel="stylesheet" href="css/site_style.css">
+
+    <!--Font Awesome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+
+<header>
+    <div class="container top-nav">
+        <a href="Home.html" class="logo">
+            <img src="img/logo-black.png" alt="Topico Logo">
+        </a>
+
+        <form action="" class="search" id="searchForm">
+            <input type="search" id="searchInput" placeholder="Search for products...">
+            <button type="submit">Search</button>
+        </form>
+
+        <div class="cart_header">
+            <div onclick="open_cart()" class="icon_cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="count_item">0</span>
+            </div>
+            <div class="tottal_price">
+                <p>My Cart:</p>
+                <p class="price_cart_Head">$0</p>
+            </div>
+        </div>
+    </div>
+
+    <nav>
+        <div class="links container">
+            <ul>
+                <li><a href="Home.html">home</a></li>
+                <li><a href="all_products.html">all product</a></li>
+                <li><a href="item.html">item details</a></li>
+                <li class="active"><a href="about.html">about us</a></li>
+                <li><a href="contact.html">contact</a></li>
+                <li><a href="my_orders.html">my orders</a></li>
+            </ul>
+            <div class="loging_signp">
+                <a href="login.html">login <i class="fa-solid fa-right-to-bracket"></i></a>
+                <a href="login.html">sign up <i class="fa-solid fa-user-plus"></i></a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- Cart Sidebar -->
+<div class="cart">
+    <div class="top_cart">
+        <h3>My cart <span class="count_item_cart">(0Item in Cart)</span></h3>
+        <span onclick="close_cart()" class="close_cart">
+            <i class="fa-regular fa-circle-xmark"></i>
+        </span>
+    </div>
+
+    <div class="items_in_cart"></div>
+
+    <div class="bottom_Cart">
+        <div class="total">
+            <p>Cart subtotal</p>
+            <p class="price_cart_total">$0</p>
+        </div>
+        <div class="button_Cart">
+            <a href="checkout.html" class="btn_cart">Proceed to checkout</a>
+            <button onclick="close_cart()" class="btn_cart trans_bg">Shop more</button>
+        </div>
+    </div>
+</div>
+
+<!-- About Section -->
+<section class="container" style="padding: 60px 0;">
+    <div style="text-align: center; max-width: 850px; margin: auto;">
+        <h1 style="font-size: 35px; margin-bottom: 20px;">About <span style="color: var(--main-color);">Topico</span></h1>
+
+        <p style="line-height: 1.8; color: var(--parg-color);">
+            Welcome to Topico, your online destination for discovering and shopping
+            for quality products. Our goal is to provide customers with a simple,
+            convenient, and enjoyable online shopping experience.
+        </p>
+
+        <p style="line-height: 1.8; color: var(--parg-color); margin-top: 15px;">
+            From electronics and computers to mobile phones and school supplies,
+            Topico brings different product categories together in one place.
+            You can explore products, compare prices, and find the items you need.
+        </p>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 25px; margin-top: 50px;">
+
+        <div style="flex: 1 1 250px; max-width: 350px; padding: 30px; text-align: center; border: 1px solid #eee; border-radius: 10px;">
+            <i class="fa-solid fa-bullseye" style="font-size: 35px; color: var(--main-color);"></i>
+            <h3 style="margin: 20px 0 10px;">Our Mission</h3>
+            <p style="line-height: 1.7; color: var(--parg-color);">
+                To make online shopping easier by providing an accessible
+                platform where customers can explore different products.
+            </p>
+        </div>
+
+        <div style="flex: 1 1 250px; max-width: 350px; padding: 30px; text-align: center; border: 1px solid #eee; border-radius: 10px;">
+            <i class="fa-solid fa-cart-shopping" style="font-size: 35px; color: var(--main-color);"></i>
+            <h3 style="margin: 20px 0 10px;">Easy Shopping</h3>
+            <p style="line-height: 1.7; color: var(--parg-color);">
+                Browse products, view their details, add items to your cart,
+                and complete your orders through a straightforward process.
+            </p>
+        </div>
+
+        <div style="flex: 1 1 250px; max-width: 350px; padding: 30px; text-align: center; border: 1px solid #eee; border-radius: 10px;">
+            <i class="fa-solid fa-tags" style="font-size: 35px; color: var(--main-color);"></i>
+            <h3 style="margin: 20px 0 10px;">Great Deals</h3>
+            <p style="line-height: 1.7; color: var(--parg-color);">
+                Discover special offers and discounted products
+                through our dedicated On Sale section.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="big_row">
+            <img src="img/logo-white.png" alt="Topico Logo">
+            <div class="hotline">
+                <i class="fa-solid fa-headset"></i>
+                <div class="text">
+                    <h5>Hotline Free 24/7</h5>
+                    <h6>(+100) 123 456 7890</h6>
+                </div>
+            </div>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+        </div>
+
+        <div class="row">
+            <h4>FAQs & Help</h4>
+            <div class="links">
+                <a href="#">F.A.Q.'s</a>
+                <a href="#">Ordering Tracking</a>
+                <a href="#">Contracts</a>
+                <a href="#">Events</a>
+                <a href="#">Help Center</a>
+            </div>
+        </div>
+
+        <div class="row">
+            <h4>Shipping & Delivery</h4>
+            <div class="links">
+                <a href="#">Delivery Information</a>
+                <a href="#">Discount</a>
+                <a href="#">Payment & Shipping</a>
+                <a href="#">Estimated Delivery Time</a>
+                <a href="#">Shipping Guide</a>
+            </div>
+        </div>
+
+        <div class="row">
+            <h4>Information</h4>
+            <div class="links">
+                <a href="#">Popular</a>
+                <a href="#">Our Services</a>
+                <a href="#">Your Account</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="bottom_footer">
+        <div class="container">
+            <p>Copyright &copy; <span>Topico</span> all rights reserved</p>
+            <div class="payment_img">
+                <img src="img/payment-1.png" alt="Payment method">
+                <img src="img/payment-2.png" alt="Payment method">
+                <img src="img/payment-3.png" alt="Payment method">
+                <img src="img/payment-4.png" alt="Payment method">
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/swiper.js"></script>
+<script src="js/site_main.js"></script>
+
+</body>
+</html>

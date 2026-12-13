@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Item Details - Topico</title>
+    <!--File CSS-->
+    <link rel="stylesheet" href="css/site_style.css">
+    <!--Font Awesome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+
+
+
+    <header>
+        <div class="container top-nav">
+            <a href="Home.html" class="logo"><img src="img/logo-black.png"></a>
+        <form action="" class="search" id="searchForm">
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search for products..."
+            >
+            <button type="submit">Search</button>
+        </form>
+
+        <div class="cart_header">
+            <div onclick="open_cart()" class="icon_cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="count_item">0</span>
+            </div>
+            <div class="tottal_price">
+                <p>My Cart:</p>
+                <p class="price_cart_Head">$0</p>
+            </div>
+        </div>
+
+        </div>
+
+        <nav>
+            <div class="links container">
+                <ul>
+                    <li><a href="Home.html">home</a></li>
+                    <li><a href="all_products.html">all product</a></li>
+                    <li class="active"><a href="item.html">item details</a></li>
+                    <li><a href="about.html">about us</a></li>
+                    <li><a href="contact.html">contact</a></li>
+                    <li><a href="my_orders.html">my orders</a></li>
+                </ul>
+
+                <div class="loging_signp">
+                    <a href="login.html">login <i class="fa-solid fa-right-to-bracket"></i></a>
+                    <a href="login.html">sign up <i class="fa-solid fa-user-plus"></i></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <div class="cart">
+        <div class="top_cart">
+            <h3>My cart <span class="count_item_cart">(0Item in Cart)</span></h3>
+            <span onclick="close_cart()" class="close_cart"><i class="fa-regular fa-circle-xmark"></i></span>
+        </div>
+
+        <div class="items_in_cart">
+            
+           
+
+        </div>
+
+        <div class="bottom_Cart">
+            <div class="total">
+                <p>Cart subtotal</p>
+                <p class="price_cart_total">$0</p>
+            </div>
+
+            <div class="button_Cart">
+                <a href="checkout.html" class="btn_cart">Proceed to checkout</a>
+                <button onclick="close_cart()" class="btn_cart trans_bg">Shop more</button>
+            </div>
+        </div>
+    </div>
+
+    
+<div class="item_detail">
+    <div class="container">
+
+        <div class="item_img">
+            <div class="big_img">
+                <img id="bigImage" src="" alt="Product image">
+            </div>
+        </div>
+
+        <div class="details_item">
+            <h1 class="name" id="productName">Loading product...</h1>
+
+            <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <div class="price">
+                <p><span id="productPrice"></span></p>
+            </div>
+
+            <h5>Availability: <span id="productAvailability"></span></h5>
+
+            <h5>Category: <span id="productCategory"></span></h5>
+
+            <p class="text_p" id="productDescription"></p>
+
+            <h4 id="productStock"></h4>
+
+            <button id="addToCartBtn">
+                Add to cart <i class="fa-solid fa-cart-arrow-down"></i>
+            </button>
+
+            <div class="icons">
+                <span><i class="fa-regular fa-heart"></i></span>
+                <span><i class="fa-solid fa-sliders"></i></span>
+                <span><i class="fa-solid fa-print"></i></span>
+                <span><i class="fa-solid fa-share-nodes"></i></span>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+    <section class="slide slide_sale">
+        <div class="container">
+            <div class="sale_sec mySwiper">
+
+                <div class="top_slide">
+                    <h2>On Sale <span>Product</span></h2>
+                </div>
+
+
+                <div id="swiper_items_sale" class="products swiper-wrapper">
+    
+                </div>
+
+
+                <div class="swiper-button-next btn_Swip"></div>
+                <div class="swiper-button-prev btn_Swip"></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="back_to_top">
+        <p>Back to top</p>
+    </div>
+
+
+    <footer>
+        <div class="container">
+            <div class="big_row">
+                <img src="img/logo-white.png">
+                <div class="hotline">
+                    <i class="fa-solid fa-headset"></i>
+
+                    <div class="text">
+                        <h5>Hotline Free 24/7</h5>
+                        <h6>(+100) 123 456 7890</h6>
+                    </div>
+                </div>
+
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+            </div>
+
+
+            <div class="row">
+                <h4>FAQs & Help</h4>
+                <div class="links">
+                    <a href="#">F.A.Q.'s</a>
+                    <a href="#">Ordering Tracking</a>
+                    <a href="#">Contracts</a>
+                    <a href="#">Events</a>
+                    <a href="#">Help Center</a>
+                </div>
+            </div>
+
+            <div class="row">
+                <h4>Shipping & Delivery</h4>
+                <div class="links">
+                    <a href="#">Delivery Information</a>
+                    <a href="#">Discount</a>
+                    <a href="#">Payment & Shipping</a>
+                    <a href="#">Estimated Delivery Time</a>
+                    <a href="#">Shipping Guide</a>
+                </div>
+            </div>
+
+            <div class="row">
+                <h4>Information</h4>
+                <div class="links">
+                    <a href="#">Popular</a>
+                    <a href="#">Our Services</a>
+                    <a href="#">Your Account</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+
+
+        </div>
+
+
+        <div class="bottom_footer">
+            <div class="container">
+                <p>Copyright &copy; <span>Topico</span> all rights reserved</p>
+
+                <div class="payment_img">
+                    <img src="img/payment-1.png">
+                    <img src="img/payment-2.png">
+                    <img src="img/payment-3.png">
+                    <img src="img/payment-4.png">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+     <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+    <script src="js/swiper.js"></script>
+    <script src="js/site_main.js"></script>
+    <script src="js/item_details.js"></script>
+</body>
+</html>
