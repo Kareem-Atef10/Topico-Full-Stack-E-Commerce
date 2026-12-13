@@ -75,6 +75,15 @@ async function placeOrder() {
     const contactEmail = document.getElementById("checkoutEmail").value.trim();
     const phoneNumber = document.getElementById("checkoutPhone").value.trim();
     const deliveryAddress = document.getElementById("checkoutAddress").value.trim();
+    // Validate Egyptian phone number
+    const phoneRegex = /^(010|011|012|015)\d{8}$/;
+
+    if (!phoneRegex.test(phoneNumber)) {
+        orderMessage.textContent = "Please enter a valid Egyptian phone number (11 digits).";
+        placeOrderBtn.disabled = false;
+        placeOrderBtn.textContent = "Place Order";
+        return;
+    }
 
     orderMessage.textContent = "";
 

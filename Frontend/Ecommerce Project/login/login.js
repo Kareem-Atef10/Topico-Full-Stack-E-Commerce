@@ -78,7 +78,7 @@ document.getElementById("goToSite").onclick = function (event) {
 
     if (logUser && logPass) {
         console.log("Both logUser and logPass are filled."); 
-        window.location.href = "Home.html";
+        window.location.href = "../html/Home.html";
     } else {
         console.log("Either logUser or logPass is empty.");
         document.getElementById("error").innerHTML = "Please fill up both inputs";
