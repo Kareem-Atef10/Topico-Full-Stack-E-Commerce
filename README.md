@@ -126,6 +126,10 @@ Swagger UI can be used to explore and test the API endpoints.
 - Open the site with 80% Zoom for better experience.
 - Make sure the frontend API configuration points to the running backend URL.
 
+## Website Screenshots
+
+[View Website Screenshots (PDF)](Topico%20Website%20Screenshots.pdf)
+
 ## Future Improvements
 
 - User authentication and authorization.
